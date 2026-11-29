@@ -1,17 +1,34 @@
-# accordadvisory
+# Accord Advisory
 
-A new Flutter project.
+Business, tax and financial advisory — company website built with Flutter.
 
-## Getting Started
+Live: https://accord-462f4.web.app
 
-This project is a starting point for a Flutter application.
+## What it is
 
-A few resources to get you started if this is your first Flutter project:
+A company website for Accord Advisory: services, why choose us, how we work,
+and a contact form. Messages from the form are saved to Cloud Firestore
+(`contacts` collection) and can be read in the Firebase console.
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+Content is a first draft — services and wording are to be confirmed with the
+business owner.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Tech
+
+- Flutter (web)
+- GetX for state management
+- Firebase Hosting + Cloud Firestore (project `accord-462f4`)
+
+## Run
+
+```sh
+flutter pub get
+flutter run -d chrome
+```
+
+## Deploy
+
+```sh
+flutter build web --release
+firebase deploy --only hosting,firestore:rules --project accord-462f4
+```

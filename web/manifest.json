@@ -1,11 +1,11 @@
 {
-    "name": "accordadvisory",
-    "short_name": "accordadvisory",
+    "name": "Accord Advisory",
+    "short_name": "Accord Advisory",
     "start_url": ".",
     "display": "standalone",
-    "background_color": "#0175C2",
-    "theme_color": "#0175C2",
-    "description": "A new Flutter project.",
+    "background_color": "#0B1220",
+    "theme_color": "#0B1220",
+    "description": "Accord Advisory — business, tax and financial advisory for growing businesses.",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [
