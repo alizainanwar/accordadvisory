@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "301848968827",
+    "project_id": "accord-462f4",
+    "storage_bucket": "accord-462f4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:301848968827:android:1da2d80d466d3db5d0acde",
+        "android_client_info": {
+          "package_name": "com.example.accordadvisory"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCYma9EOpvZK5uMEbwjKuvzQtZn2DYhuec"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
