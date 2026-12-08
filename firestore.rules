@@ -1,0 +1,14 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Public contact form: anyone can send a message, no one can read
+    // messages from the app. Messages are read in the Firebase console.
+    match /contacts/{message} {
+      allow create: if true;
+      allow read, update, delete: if false;
+    }
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}
