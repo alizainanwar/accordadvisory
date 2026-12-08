@@ -1,0 +1,176 @@
+import '../models/consultant.dart';
+import '../models/consultant_post.dart';
+
+class SeedData {
+  static const List<String> pakistaniCities = [
+    'All Cities',
+    'Lahore',
+    'Karachi',
+    'Islamabad',
+    'Rawalpindi',
+    'Faisalabad',
+    'Multan',
+    'Peshawar',
+  ];
+
+  static final List<Consultant> consultants = [
+    const Consultant(
+      id: 'ceo_accord',
+      name: 'Zain Ul Abideen',
+      role: 'Chief Executive Officer (CEO) & Principal Tax Advisor',
+      isCeo: true,
+      city: 'Lahore',
+      phone: '+923001234567',
+      whatsapp: '923001234567',
+      email: 'ceo@accordadvisorygroup.com',
+      bio:
+          'Leading Accord Advisory Group across Pakistan. Specialist in FBR Corporate Tax Planning, SECP Registrations, Tax Audits, and Strategic Advisory for SMEs & Enterprises.',
+      specialties: [
+        'Corporate Tax',
+        'FBR Appeals & Audits',
+        'SECP Registration',
+        'Cross-Border Advisory',
+      ],
+      totalClients: 420,
+      experienceYears: 12,
+    ),
+    const Consultant(
+      id: 'c_karachi_1',
+      name: 'Ayesha Siddiqui',
+      role: 'Regional Lead & Senior Sales Tax Consultant',
+      isCeo: false,
+      city: 'Karachi',
+      phone: '+923212345678',
+      whatsapp: '923212345678',
+      email: 'ayesha.khi@accordadvisorygroup.com',
+      bio:
+          'Handling SRB & FBR Sales Tax compliance, import/export rebates, and manufacturing sector audits across Karachi & Sindh.',
+      specialties: ['SRB & Sales Tax', 'Import/Export', 'Corporate Filings'],
+      totalClients: 265,
+      experienceYears: 9,
+    ),
+    const Consultant(
+      id: 'c_isb_1',
+      name: 'Hamza Tariq',
+      role: 'Director IT Exports & Freelancer Tax',
+      isCeo: false,
+      city: 'Islamabad',
+      phone: '+923333456789',
+      whatsapp: '923333456789',
+      email: 'hamza.isb@accordadvisorygroup.com',
+      bio:
+          'Dedicated advisor for IT companies, software houses, and freelancers in Islamabad/Rawalpindi. PSEB 0.25% FTR & foreign remittance structuring.',
+      specialties: ['PSEB & IT Tax', 'Freelancer NTN', 'US/UK LLC Tax'],
+      totalClients: 310,
+      experienceYears: 7,
+    ),
+    const Consultant(
+      id: 'c_fsd_1',
+      name: 'Bilal Ahmad',
+      role: 'Senior Business & AOP Tax Consultant',
+      isCeo: false,
+      city: 'Faisalabad',
+      phone: '+923014567890',
+      whatsapp: '923014567890',
+      email: 'bilal.fsd@accordadvisorygroup.com',
+      bio:
+          'Helping textile exporters, traders, and AOP partnerships in Faisalabad with annual returns, withholding statements, and PRA compliance.',
+      specialties: ['Textile & AOP', 'PRA Compliance', 'Withholding Tax'],
+      totalClients: 198,
+      experienceYears: 8,
+    ),
+    const Consultant(
+      id: 'c_rwp_1',
+      name: 'Sana Malik',
+      role: 'Salaried & Real Estate Tax Specialist',
+      isCeo: false,
+      city: 'Rawalpindi',
+      phone: '+923455678901',
+      whatsapp: '923455678901',
+      email: 'sana.rwp@accordadvisorygroup.com',
+      bio:
+          'Streamlining income tax returns, wealth statements, and property Section 7E / Capital Gains compliance for salaried professionals.',
+      specialties: ['Salaried Returns', 'Wealth Statement', 'Property Tax 7E'],
+      totalClients: 240,
+      experienceYears: 6,
+    ),
+    const Consultant(
+      id: 'c_mux_1',
+      name: 'Usman Farooq',
+      role: 'Agri-Business & SME Tax Advisor',
+      isCeo: false,
+      city: 'Multan',
+      phone: '+923026789012',
+      whatsapp: '923026789012',
+      email: 'usman.mux@accordadvisorygroup.com',
+      bio:
+          'Supporting Southern Punjab distributors, cold storages, and SMEs with NTN registration, active taxpayer status (ATL), and FBR notices.',
+      specialties: ['SME & Traders', 'ATL Restoration', 'FBR Notices'],
+      totalClients: 154,
+      experienceYears: 5,
+    ),
+  ];
+
+  static final List<ConsultantPost> posts = [
+    ConsultantPost(
+      id: 'post_1',
+      consultantId: 'ceo_accord',
+      consultantName: 'Zain Ul Abideen',
+      consultantRole: 'Chief Executive Officer (CEO) & Principal Tax Advisor',
+      city: 'Lahore',
+      isCeo: true,
+      category: PostCategory.newUpdate,
+      title: 'Resolved 3 Major FBR Audit Notices & Expanded Lahore Desk',
+      content:
+          'Successfully closed 3 complex Section 122(5A) corporate tax audit proceedings for manufacturing clients in Lahore with zero additional penalty, and onboarded 12 new corporate retainers this week.',
+      newClientsCount: 12,
+      likesCount: 28,
+      createdAt: DateTime.now().subtract(const Duration(hours: 3)),
+    ),
+    ConsultantPost(
+      id: 'post_2',
+      consultantId: 'c_isb_1',
+      consultantName: 'Hamza Tariq',
+      consultantRole: 'Director IT Exports & Freelancer Tax',
+      city: 'Islamabad',
+      isCeo: false,
+      category: PostCategory.clientMilestone,
+      title: '18 Freelancers & Software Houses Registered with PSEB (0.25% Tax)',
+      content:
+          'Completed NTN + PSEB certification and Section 154A final tax return filings for 18 Islamabad & Rawalpindi IT exporters, saving them thousands in withholding deductions.',
+      newClientsCount: 18,
+      likesCount: 21,
+      createdAt: DateTime.now().subtract(const Duration(hours: 9)),
+    ),
+    ConsultantPost(
+      id: 'post_3',
+      consultantId: 'c_karachi_1',
+      consultantName: 'Ayesha Siddiqui',
+      consultantRole: 'Regional Lead & Senior Sales Tax Consultant',
+      city: 'Karachi',
+      isCeo: false,
+      category: PostCategory.taxAlert,
+      title: 'Monthly SRB & FBR Sales Tax Filings Completed for 24 Clients',
+      content:
+          'Wrapped up monthly Annex-C & sales tax returns ahead of the 15th/18th deadline for 24 Karachi commercial importers and logistics firms. Reminder: reconcile input invoices early!',
+      newClientsCount: 24,
+      likesCount: 17,
+      createdAt: DateTime.now().subtract(const Duration(days: 1, hours: 4)),
+    ),
+    ConsultantPost(
+      id: 'post_4',
+      consultantId: 'c_fsd_1',
+      consultantName: 'Bilal Ahmad',
+      consultantRole: 'Senior Business & AOP Tax Consultant',
+      city: 'Faisalabad',
+      isCeo: false,
+      category: PostCategory.advisoryTip,
+      title: 'Converted 9 Sole Proprietors to Registered AOP / Pvt Ltd',
+      content:
+          'Guided 9 growing Faisalabad textile & trading businesses through SECP incorporation and PRA registration for better tax structuring and banking credibility.',
+      newClientsCount: 9,
+      likesCount: 14,
+      createdAt: DateTime.now().subtract(const Duration(days: 2)),
+    ),
+  ];
+}
